@@ -1,57 +1,122 @@
 <!DOCTYPE html>
 <html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <link rel="stylesheet" href="style.css" />
+    <title>Home</title>
+  </head>
 
-<head>
-    <meta charset="UTF-8">
-    <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <link rel="stylesheet" href="style.css">
-    <title>Stage One</title>
-</head>
-
-<body>
+  <body>
     <main>
-        <div class="profile-card" data-testid="test-profile-card">
-            <h3 class="header">HNG 13 STAGE ZERO TASK</h3>
-            <div class="topContainer">
-                <div class="row">
-                    <div class="imgContainer">
-                        <img data-testid="test-user-avatar" src="img/myProfilePic.jpg" alt="myProfilePic">
-                    </div>
-                    <div class="textContainer">
-                        <div class="myInfo">
-                            <h2 class="info">Slack-Name: <span data-testid="test-user-name">DigitaMac</span></h2>
-                            <p class="info">Time: <span class="current-time"  data-testid="test-user-time"></span></p>
-                            <p class="info">Day: <span class="current-day" data-testid="test-user-day"></span></p>
-                            <p class="info">Email: <span data-testid="test-user-email">danielodebunmi6@gmail.com</span></p>
-                            <p class="info">Bio: <span class="bio" data-testid="test-user-bio">I'm a passionate developer who enjoys building creative and efficient software solutions. I love learning new technologies, solving problems through code, and working on projects that make an impact.</span></p>
-                        </div>
-                        <div class="aboutContainer">
-                            <div class="hobbiesContainer">
-                                <h2 class="list">Hobbies</h2>
-                                <div>
-                                    <p class="item" data-testid="test-user-hobbies"> 🎮 Gaming</p>
-                                    <p class="item" data-testid="test-user-hobbies"> 🧑‍💻 Coding</p>
-                                    <p class="item" data-testid="test-user-hobbies"> ⚽ Football</p>
-                                </div>
-                            </div>
-                            <div class="dislikesContainer">
-                                <h2 class="list">Dislikes</h2>
-                                <div>
-                                    <p class="item" data-testid="test-user-dislikes"> 🥗 Eba</p>
-                                    <p class="item" data-testid="test-user-dislikes"> 🏥 Hospitals</p>
-                                </div>
-                            </div>
-                        </div>
-                    </div>
-                </div>
+      <nav>
+        <a href="index.html">Home</a>
+        <a href="about.html">About Me</a>
+        <a href="contact.html">Contact</a>
+      </nav>
+      <div class="profile-card" data-testid="test-profile-card">
+        <h3 class="header">HNG 13 STAGE ZERO TASK</h3>
+        <div class="topContainer">
+          <div class="row">
+            <div class="imgContainer">
+              <img
+                data-testid="test-user-avatar"
+                src="img/myProfilePic.jpg"
+                alt="myProfilePic"
+              />
             </div>
-            <ul class="bottomContainer" data-testid="test-user-social-links">
-                <li><img class="social-img" src="img/telegram.png" alt="telegram" ><a data-testid="test-user-social-telegram" href="https://t.me/EngrMarcus" target="_blank" rel="noopener noreferrer">Telegram</a></li>
-                <li><img class="social-img" src="img/whatsapp.png" alt="Whatsapp" ><a data-testid="test-user-social-whatsapp" href="https://wa.me/+2349044012936" target="_blank" rel="noopener noreferrer">Whatsapp</a></li>
-                <li><img class="social-img" src="img/instagram.png" alt="Instagram" ><a data-testid="test-user-social-instagram" href="https://www.instagram.com/daredaniel1?igsh=eXptZHp3Y3Ztdjdu" target="_blank" rel="noopener noreferrer">Instagram</a></li>
-            </ul>
+            <div class="textContainer">
+              <div class="myInfo">
+                <h2 class="info">
+                  Slack-Name:
+                  <span data-testid="test-user-name">DigitaMac</span>
+                </h2>
+                <p class="info">
+                  Time:
+                  <span
+                    class="current-time"
+                    data-testid="test-user-time"
+                  ></span>
+                </p>
+                <p class="info">
+                  Day:
+                  <span class="current-day" data-testid="test-user-day"></span>
+                </p>
+                <p class="info">
+                  Email:
+                  <span data-testid="test-user-email"
+                    >danielodebunmi6@gmail.com</span
+                  >
+                </p>
+                <p class="info">
+                  Bio:
+                  <span class="bio" data-testid="test-user-bio"
+                    >I'm a passionate developer who enjoys building creative and
+                    efficient software solutions. I love learning new
+                    technologies, solving problems through code, and working on
+                    projects that make an impact.</span
+                  >
+                </p>
+              </div>
+              <div class="aboutContainer">
+                <div class="hobbiesContainer">
+                  <h2 class="list">Hobbies</h2>
+                  <div>
+                    <p class="item" data-testid="test-user-hobbies">
+                      🎮 Gaming
+                    </p>
+                    <p class="item" data-testid="test-user-hobbies">
+                      🧑‍💻 Coding
+                    </p>
+                    <p class="item" data-testid="test-user-hobbies">
+                      ⚽ Football
+                    </p>
+                  </div>
+                </div>
+                <div class="dislikesContainer">
+                  <h2 class="list">Dislikes</h2>
+                  <div>
+                    <p class="item" data-testid="test-user-dislikes">🥗 Eba</p>
+                    <p class="item" data-testid="test-user-dislikes">
+                      🏥 Hospitals
+                    </p>
+                  </div>
+                </div>
+              </div>
+            </div>
+          </div>
         </div>
+        <ul class="bottomContainer" data-testid="test-user-social-links">
+          <li>
+            <img class="social-img" src="img/telegram.png" alt="telegram" /><a
+              data-testid="test-user-social-telegram"
+              href="https://t.me/EngrMarcus"
+              target="_blank"
+              rel="noopener noreferrer"
+              >Telegram</a
+            >
+          </li>
+          <li>
+            <img class="social-img" src="img/whatsapp.png" alt="Whatsapp" /><a
+              data-testid="test-user-social-whatsapp"
+              href="https://wa.me/+2349044012936"
+              target="_blank"
+              rel="noopener noreferrer"
+              >Whatsapp</a
+            >
+          </li>
+          <li>
+            <img class="social-img" src="img/instagram.png" alt="Instagram" /><a
+              data-testid="test-user-social-instagram"
+              href="https://www.instagram.com/daredaniel1?igsh=eXptZHp3Y3Ztdjdu"
+              target="_blank"
+              rel="noopener noreferrer"
+              >Instagram</a
+            >
+          </li>
+        </ul>
+      </div>
     </main>
-    <script src="script.js"></script>
-</body>
+    
+  </body>
 </html>

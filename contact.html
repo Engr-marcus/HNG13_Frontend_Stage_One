@@ -1,0 +1,79 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <link rel="stylesheet" href="style.css" />
+    <title>Contact Me</title>
+  </head>
+  <body>
+    <main>
+      <nav>
+        <a href="index.html">Home</a>
+        <a href="about.html">About Me</a>
+        <a href="contact.html">Contact</a>
+      </nav>
+      <form id="contactForm" novalidate>
+          <h1 class="header">CONTACT US</h1>
+        <div>
+          <label for="name">Full Name</label>
+          <input
+            type="text"
+            id="name"
+            data-testid="test-contact-name"
+            required
+          />
+          <p
+            id="error-name"
+            data-testid="test-contact-error-name"
+            aria-describedby="name"
+          ></p>
+        </div>
+
+        <div>
+          <label for="email">Email</label>
+          <input
+            type="email"
+            id="email"
+            data-testid="test-contact-email"
+            required
+          />
+          <p
+            id="error-email"
+            data-testid="test-contact-error-email"
+            aria-describedby="email"
+          ></p>
+        </div>
+
+        <div>
+          <label for="subject">Subject</label>
+          <input
+            type="text"
+            id="subject"
+            data-testid="test-contact-subject"
+            required
+          />
+          <p id="error-subject" data-testid="test-contact-error-subject"></p>
+        </div>
+
+        <div>
+          <label for="message">Message</label>
+          <textarea
+            id="message"
+            data-testid="test-contact-message"
+            minlength="10"
+            required
+          ></textarea>
+          <p id="error-message" data-testid="test-contact-error-message"></p>
+        </div>
+
+        <button type="submit" data-testid="test-contact-submit">Send</button>
+      </form>
+
+      <p id="success" data-testid="test-contact-success" hidden>
+        ✅ Message sent successfully!
+      </p>
+    </main>
+    <script src="script.js"></script>
+  </body>
+</html>
